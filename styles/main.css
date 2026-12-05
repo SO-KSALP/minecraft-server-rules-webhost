@@ -68,3 +68,12 @@ footer {
   border-radius: 14px;
   font-size: 0.95rem;
 }
+
+.intro {
+  margin-top: 48px;
+  padding: 16px 20px;
+  background: #ebebeb;
+  color: #000000;
+  border-radius: 14px;
+  font-size: 0.95rem;
+}
