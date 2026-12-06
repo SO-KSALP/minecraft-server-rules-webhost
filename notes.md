@@ -1,7 +1,6 @@
 # SO Server
 
-## Server Health
-- **Server Health Dashboard:** https://spark.lucko.me/bqyDzjS5kg
+**Server Health Dashboard:** https://spark.lucko.me/bqyDzjS5kg
 
 ---
 
@@ -44,8 +43,9 @@ Approximately 15 minutes after launch:
 
 ### LightBans
 #### Main Moderation
-| `/mod <player>` | Open moderation GUI |
-| `/check <player>` | View active moderation history |
+`/mod <player>` -  Open moderation GUI
+
+`/check <player>` - View active moderation history
 #### Other Commands
 | Command | Description |
 |---|---|
