@@ -2,8 +2,6 @@
 
 **Server Health Dashboard:** https://spark.lucko.me/bqyDzjS5kg
 
----
-
 ## Pre-Launch Setup
 
 - Deactivate the End
@@ -11,8 +9,6 @@
 - (Optional) Install maintenance plugin
 - Fill the whitelist
 - Distribute the server URL to students
-
----
 
 ## Launch Checklist
 
@@ -29,15 +25,12 @@ Approximately 15 minutes after launch:
 /gamerule pvp true
 ```
 
----
 
 ## Events
 
 - **End Event**
 - **Contests**
 - **Skill-Based Tournament**
-
----
 
 ## Moderator Guide
 
@@ -49,12 +42,12 @@ Approximately 15 minutes after launch:
 #### Other Commands
 | Command | Description |
 |---|---|
-| `/warn <reason>` | Warn a player |
-| `/ban <time> <reason>` | Ban a player |
-| `/mute <time> <reason>` | Mute a player |
-| `/unban <player>` | Remove a ban |
-| `/unmute <player>` | Remove a mute |
-| `/unwarn <player>` | Remove a warning |
+| `/warn [reason]` | Warn a player |
+| `/ban [time] [reason]` | Ban a player |
+| `/mute [time] [reason]` | Mute a player |
+| `/unban [player]` | Remove a ban |
+| `/unmute [player]` | Remove a mute |
+| `/unwarn [player]` | Remove a warning |
 
 ### Prism (Anti-grief)
 
@@ -64,7 +57,6 @@ Approximately 15 minutes after launch:
 | `/pr preview-rollback a:<break/death> since:<time>` | Preview a rollback |
 | `/pr preview-apply` | Apply the previewed rollback |
 
----
 
 ## Emergency Procedures
 
@@ -74,4 +66,3 @@ Approximately 15 minutes after launch:
 | `/maintenance on` | Enable maintenance mode |
 | `/minecraft:kick @a` | Kick all players |
 
----
