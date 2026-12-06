@@ -1,7 +1,3 @@
-markdown
-
-````markdown
-
 # SO Server
 
 ## Server Health
@@ -121,5 +117,3 @@ Approximately 15 minutes after launch:
 ```
 
 ---
-
-````
