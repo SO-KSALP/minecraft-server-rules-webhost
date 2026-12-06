@@ -40,6 +40,7 @@ Approximately 15 minutes after launch:
 
 `/check <player>` - View active moderation history
 #### Other Commands
+
 | Command | Description |
 |---|---|
 | `/warn [reason]` | Warn a player |
