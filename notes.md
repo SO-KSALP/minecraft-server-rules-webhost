@@ -6,7 +6,6 @@
 
 - Deactivate the End
 - Increase maximum player count
-- (Optional) Install maintenance plugin
 - Fill the whitelist
 - Distribute the server URL to students
 
