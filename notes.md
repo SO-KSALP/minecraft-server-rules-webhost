@@ -4,9 +4,6 @@
 
 ## Pre-Launch Setup
 
-- Deactivate the End
-- Increase maximum player count
-- Fill the whitelist
 - Distribute the server URL to students
 
 ## Launch Checklist
@@ -16,6 +13,7 @@ Execute the following commands when launching the server:
 ```mcfunction
 /gamerule spawn_monsters true
 /worldborder set 30000000
+/time resume
 ```
 
 Approximately 15 minutes after launch:
@@ -63,6 +61,6 @@ Approximately 15 minutes after launch:
 | Command | Description |
 |---|---|
 | `/tick freeze` | Freeze server ticks |
-| `/maintenance on` | Enable maintenance mode |
+| `/mt on` | Enable maintenance mode |
 | `/minecraft:kick @a` | Kick all players |
 
