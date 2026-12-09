@@ -4,9 +4,11 @@
 
 ## Pre-Launch Setup
 
-- Distribute the server URL to students
+*Setup Completed, server ready*
 
 ## Launch Checklist
+
+Opening Server: `/mt off`
 
 Execute the following commands when launching the server:
 
